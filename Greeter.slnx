@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GreeterClient/GreeterClient.csproj" Id="bb2ef1a0-9161-4091-978b-7b98814e2b2b" />
+  <Project Path="GreeterServer/GreeterServer.csproj" />
+</Solution>
